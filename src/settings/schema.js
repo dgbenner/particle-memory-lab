@@ -53,7 +53,7 @@ export const SCHEMA = [
     options: [['sphere', 'Sphere'], ['torusKnot', 'Torus knot'], ['prism', 'Triangular prism ring'],
       ['lattice', 'Cube lattice'], ['ring', 'Ring'], ['wave', 'Wave plane'], ['galaxy', 'Spiral galaxy'],
       ['lorenz', 'Lorenz attractor'], ['aizawa', 'Aizawa attractor'], ['thomas', 'Thomas attractor'],
-      ['text', 'Text'], ['image', 'Image'], ['imageGrid', 'Image grid (tile wall)'], ['model', 'Model (.glb)']] },
+      ['text', 'Text'], ['image', 'Image'], ['imageGrid', 'Image grid (tile wall)'], ['airliner', 'Airliner (Blender model)'], ['model', 'Model (.glb)']] },
   { key: 'shapeFill', label: 'Fill', section: 'Shape & Morph', type: 'select', default: 'surface',
     options: [['surface', 'Surface'], ['volume', 'Volume']] },
   { key: 'torusP', label: 'Torus knot p', section: 'Shape & Morph', type: 'range', min: 1, max: 9, step: 1, default: 2 },

@@ -107,6 +107,23 @@ export const PRESETS = [
       bgTop: '#010409', bgBottom: '#020b16', autoOrbit: 0.02,
     },
   },
+  {
+    id: 'contrail',
+    name: 'Contrail',
+    mood: ['HIGH', 'STEADY'],
+    description: 'An airliner from Dan\u2019s flight tracker, built in Blender, held in pale light at altitude while vapor streams off it.',
+    values: {
+      shapeSource: 'airliner',
+      sprite: 'soft', size: 1.2, sizeVar: 0.5, sparkle: 0.2,
+      pull: 6, noiseStrength: 0.6, noiseScale: 1.4, noiseSpeed: 0.25, damping: 0.95, maxSpeed: 6, gravity: 0.05,
+      settle: 0.85, settleTime: 2,
+      colorMode: 'speed', colorA: '#e8f4ff', colorB: '#4fc3ff', intensity: 0.7, opacity: 0.1, speedRange: 1.4,
+      blending: 'additive',
+      bloomStrength: 0.5, bloomRadius: 0.7, bloomThreshold: 0.35, trails: 0.9, grain: 0.04, vignette: 0.5, aberration: 0,
+      fov: 40, distance: 3.6, autoOrbit: 0.04, orbitSway: 30,
+      bgTop: '#01050c', bgBottom: '#071526',
+    },
+  },
 ];
 
 export const recipeIndex = (id) => Math.max(0, PRESETS.findIndex((p) => p.id === canonical(id)));
